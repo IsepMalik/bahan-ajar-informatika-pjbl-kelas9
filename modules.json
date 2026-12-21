@@ -39,7 +39,7 @@
     "project": "Library Visual Blok Kalkulator Geometri & Pensi (min. 4 function & 2 procedure tervalidasi) + Poster/Infografis Dokumentasi Tabel Modul & Grafik Efisiensi.",
     "desc": "Modul digital interaktif berbasis Project-Based Learning (PjBL) 6 sintaks untuk Kelas 9 yang membimbing siswa merancang, membangun, menguji, dan mendokumentasikan Library dalam Pemrograman Visual Blok (Blockly/Scratch) guna mengatasi kode berulang dan rawan error.",
     "status": "Aktif",
-    "color": "merah muda",
+    "color": "pink",
     "features": ["Simulasi", "Audio", "Komik", "Kuis"],
     "htmlUrl": "INF9_PJBL_Mengembangkan_Library.html"
   }
