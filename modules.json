@@ -20,5 +20,16 @@
     "color": "blue",
     "features": ["Simulasi", "Audio", "Komik", "Kuis"],
     "htmlUrl": "INF9_PJBL_Struktur_Data_Graph.html"
+  },
+  {
+    "id": "mod3",
+    "title": "Analisis Data dan Visualisasinya",
+    "chapter": "Bab 1 - Analisis Data dan Visualisasinya",
+    "project": "Laporan & Infografis Visualisasi Data Bersih (Spreadsheet + Poster A3 / Digital) tentang data nyata lingkungan sekolah (mis. Data Sampah Organik & Anorganik 2024 atau Korelasi Kalori Jajan vs Berat Badan 20 Siswa).",
+    "desc": "Bahan ajar digital interaktif bernuansa jingga ini mengajak siswa menjadi Detektif Data melalui model Project-Based Learning (PjBL) 6 sintaks lengkap. Siswa belajar membersihkan data mentah, mengeksplorasi statistik dasar (COUNT, MIN, MAX, AVERAGE), dan memilih visualisasi yang paling tepat untuk menjawab pertanyaan analisis.",
+    "status": "Aktif",
+    "color": "orange",
+    "features": ["Simulasi", "Audio", "Komik", "Kuis"],
+    "htmlUrl": "INF9_PJBL_Analisis_Data_dan_Visualisasinya.html"
   }
 ]
