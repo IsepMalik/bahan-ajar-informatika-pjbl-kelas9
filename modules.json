@@ -119,5 +119,16 @@
     "color": "emerald",
     "features": ["Simulasi", "Audio", "Komik", "Kuis"],
     "htmlUrl": "INF9_PJBL_Keamanan_Jaringan_Nirkabel.html"
+  },
+  {
+    "id": "mod12",
+    "title": "Perlindungan Data Pribadi",
+    "chapter": "Bab 4 - Perlindungan Data Pribadi",
+    "project": "Kit Audit Privasi & Infografis Kampanye Brankas 4 Lapis Data Pribadi (lembar cek audit profil medsos + poster visual kampanye keamanan digital).",
+    "desc": "Modul interaktif Project-Based Learning (6 Sintaks) Informatika Kelas 9 yang membahas cara melindungi data pribadi dari risiko Wi-Fi publik (Man-in-the-Middle) dan peretasan akun melalui konsep Amplop Publik vs Privat serta Brankas Pertahanan 4 Lapis.",
+    "status": "Aktif",
+    "color": "blue",
+    "features": ["Simulasi", "Audio", "Komik", "Kuis"],
+    "htmlUrl": "INF9_PJBL_Perlindungan_Data_Pribadi.html"
   }
 ]
