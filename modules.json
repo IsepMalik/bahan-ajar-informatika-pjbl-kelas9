@@ -97,5 +97,16 @@
     "color": "pink",
     "features": ["Simulasi", "Audio", "Komik", "Kuis"],
     "htmlUrl": "INF9_PJBL_Jenis_Informasi.html"
+  },
+  {
+    "id": "mod10",
+    "title": "Serangan Siber",
+    "chapter": "Bab 4 - Serangan Siber",
+    "project": "Playbook & Infografis Kampanye Detektif Siber: Pertahanan Berlapis (poster digital/cetak A3 atau panduan saku PDF/Canva) yang memetakan alur serangan siber beserta langkah pencegahan praktis di jaringan publik.",
+    "desc": "Modul digital interaktif Informatika Kelas IX ini mengajak siswa menjadi Detektif Siber untuk membongkar cara kerja Man-in-the-Middle (MitM), Phishing, Malware (Virus, Worm, Trojan Horse, Spyware, Ransomware), DDoS, dan Dictionary Attack melalui 6 sintaks Project-Based Learning (PjBL).",
+    "status": "Aktif",
+    "color": "purple",
+    "features": ["Simulasi", "Audio", "Komik", "Kuis"],
+    "htmlUrl": "INF9_PJBL_Serangan_Siber.html"
   }
 ]
