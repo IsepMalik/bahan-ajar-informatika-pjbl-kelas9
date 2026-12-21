@@ -130,5 +130,16 @@
     "color": "blue",
     "features": ["Simulasi", "Audio", "Komik", "Kuis"],
     "htmlUrl": "INF9_PJBL_Perlindungan_Data_Pribadi.html"
+  },
+  {
+    "id": "mod13",
+    "title": "Perilaku dan Kesadaran Penuh (Mindfulness) pada Dunia Digital",
+    "chapter": "Bab 4 - Perilaku dan Kesadaran Penuh (Mindfulness) pada Dunia Digital",
+    "project": "Poster Kampanye (cetak A3 / infografis digital) & Jurnal Tantangan 7 Hari Jeda Sadar Digital (IAA) yang memuat panduan Jeda Napas 4-4-4, filter pra-unggah anti-hoaks, aturan privasi akun, dan log refleksi screen time harian.",
+    "desc": "Modul interaktif Informatika Kelas IX berbasis Project-Based Learning (PjBL) 6 sintaks yang mengupas perilaku digital sehat, penerapan kesadaran penuh (Mindfulness) melalui prinsip IAA (Intention, Attention, Attitude), evaluasi konten anti-hoaks, pencegahan phishing, serta pengelolaan dampak screen time berlebih.",
+    "status": "Aktif",
+    "color": "orange",
+    "features": ["Simulasi", "Audio", "Komik", "Kuis"],
+    "htmlUrl": "INF9_PJBL_Perilaku_dan_Kesadaran_Penuh.html"
   }
 ]
