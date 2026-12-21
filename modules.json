@@ -108,5 +108,16 @@
     "color": "purple",
     "features": ["Simulasi", "Audio", "Komik", "Kuis"],
     "htmlUrl": "INF9_PJBL_Serangan_Siber.html"
+  },
+  {
+    "id": "mod11",
+    "title": "Keamanan Jaringan Nirkabel di Ruang Publik",
+    "chapter": "Bab 4 - Keamanan Jaringan Nirkabel di Ruang Publik",
+    "project": "Kartu Saku / Infografis Kunci Aman Jaringan Nirkabel di Ruang Publik (poster digital/cetak A3 atau panduan saku PDF/Canva) lengkap dengan diagram lorong VPN (plaintext → ciphertext) dan checklist aman Wi-Fi publik & Bluetooth.",
+    "desc": "Modul digital interaktif Informatika Kelas IX bernuansa emerald ini membahas bagaimana data meluncur lewat gelombang radio di jaringan nirkabel (Wi-Fi), bahaya Wi-Fi publik terbuka (Man-in-the-Middle & halaman login tiruan), serta solusi enkripsi (plaintext → ciphertext), VPN, WPA2/WPA3, firewall, dan 2FA melalui 6 sintaks PjBL.",
+    "status": "Aktif",
+    "color": "emerald",
+    "features": ["Simulasi", "Audio", "Komik", "Kuis"],
+    "htmlUrl": "INF9_PJBL_Keamanan_Jaringan_Nirkabel.html"
   }
 ]
