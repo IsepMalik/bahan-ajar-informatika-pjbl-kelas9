@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": "mod1",
+    "title": "Struktur Data Tree",
+    "chapter": "Bab 1 - Struktur Data Tree",
+    "project": "Paket Desain & Purwarupa Digital Struktur Data Tree: (1) Arsitektur Folder Tugas Sekolah rapi, dan (2) Poster Infografis A3/Digital Decision Tree Pilah Sampah Ramah Lingkungan SMPN 3 Bandung.",
+    "desc": "Bahan ajar digital interaktif bernuansa emerald ini membahas Struktur Data Tree (pohon terbalik) menggunakan model Project-Based Learning (PjBL) 6 sintaks lengkap. Dilengkapi komik kontekstual, podcast audio, grafik efisiensi pencarian, serta dua laboratorium simulasi virtual (Eksplorasi Pohon Terbalik & Pohon Keputusan).",
+    "status": "Aktif",
+    "color": "emerald",
+    "features": ["Simulasi", "Audio", "Komik", "Kuis"],
+    "htmlUrl": "INF9_PJBL_Struktur_Data_Tree.html"
+  }
+]
