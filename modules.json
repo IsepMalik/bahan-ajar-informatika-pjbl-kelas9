@@ -42,5 +42,16 @@
     "color": "pink",
     "features": ["Simulasi", "Audio", "Komik", "Kuis"],
     "htmlUrl": "INF9_PJBL_Mengembangkan_Library.html"
+  },
+  {
+    "id": "mod5",
+    "title": "Pemrograman Visual Blok",
+    "chapter": "Bab 2 - Pemrograman Visual Blok",
+    "project": "Paket Translasi Kode 3-in-1 Jembatan Blok → Teks (luasLingkaran, luasPersegi, & Siapa namamu? dalam Blockly, Python, dan C) + Poster/Infografis Perbandingan Paradigma.",
+    "desc": "Modul digital interaktif berbasis Project-Based Learning (PjBL) 6 sintaks bernuansa ungu untuk Kelas 9 yang membimbing siswa membandingkan, menerjemahkan, dan menguji logika program dari Visual Blok (Scratch/Blockly) ke Pemrograman Tekstual (Python & Bahasa C).",
+    "status": "Aktif",
+    "color": "purple",
+    "features": ["Simulasi", "Audio", "Komik", "Kuis"],
+    "htmlUrl": "INF9_PJBL_Pemrograman_Visual_Blok.html"
   }
 ]
