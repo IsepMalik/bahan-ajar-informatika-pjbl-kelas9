@@ -9,5 +9,16 @@
     "color": "emerald",
     "features": ["Simulasi", "Audio", "Komik", "Kuis"],
     "htmlUrl": "INF9_PJBL_Struktur_Data_Tree.html"
+  },
+  {
+    "id": "mod2",
+    "title": "Struktur Data Graph",
+    "chapter": "Bab 1 - Struktur Data Graph",
+    "project": "Peta Jaringan & Infografis A3 / Digital Rute Optimal Berbasis Struktur Data Graph (memetakan rumah siswa, 10 rumah teman terdekat, dan SMP Negeri 3 Bandung beserta tabel bobot dan analisis rute jemput tercepat).",
+    "desc": "Bahan ajar digital interaktif bernuansa biru ini membedah Struktur Data Graph (jaringan simpul, ruas, bobot, dan arah) dengan model Project-Based Learning (PjBL) 6 sintaks lengkap. Dilengkapi komik investigasi rute truk sampah 18 km, podcast audio, grafik analisis bobot, serta dua laboratorium simulasi virtual (Dijkstra Rute TPA/TPU & Graf Berarah).",
+    "status": "Aktif",
+    "color": "blue",
+    "features": ["Simulasi", "Audio", "Komik", "Kuis"],
+    "htmlUrl": "INF9_PJBL_Struktur_Data_Graph.html"
   }
 ]
