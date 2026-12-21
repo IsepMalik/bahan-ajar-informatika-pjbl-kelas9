@@ -57,12 +57,23 @@
   {
     "id": "mod6",
     "title": "Pemrosesan Data",
-    "chapter": "Bab 2 - Pemrosesan Data",
+    "chapter": "Bab 3 - Pemrosesan Data",
     "project": "Infografis Audit RAM & Blueprint Perangkat Pintar Ramah Siswa SMPN 3 Bandung (poster digital/A3 yang memetakan siklus Input → RAM → CPU [CU+ALU] → Output & Storage).",
     "desc": "Modul digital interaktif Informatika Kelas IX berbasis PjBL 6 Sintaks yang membedah misteri komputer macet saat mengetik 5 + 3 hingga memahami siklus Input → Proses (RAM, CU, ALU) → Output & Penyimpanan.",
     "status": "Aktif",
     "color": "emerald",
     "features": ["Simulasi", "Audio", "Komik", "Kuis"],
     "htmlUrl": "INF9_PJBL_Pemrosesan_Data.html"
+  },
+  {
+    "id": "mod7",
+    "title": "Penyajian Data",
+    "chapter": "Bab 3 - Penyajian Data",
+    "project": "Slide Presentasi & Dashboard Visual Laporan Data Bank Sampah SMPN 3 Bandung (diolah di Microsoft Excel 2023 lalu diintegrasikan ke slide presentasi, plus 1 grafik bonus analisis Screen Time atau Diagram Pencar).",
+    "desc": "Modul digital interaktif Informatika Kelas IX berbasis PjBL 6 Sintaks yang membedah alasan mengapa grafik jauh lebih cepat dipahami daripada tabel mentah melalui proyek Bank Sampah SMP Negeri 3 Bandung.",
+    "status": "Aktif",
+    "color": "blue",
+    "features": ["Simulasi", "Audio", "Komik", "Kuis"],
+    "htmlUrl": "INF9_PJBL_Penyajian_Data.html"
   }
 ]
