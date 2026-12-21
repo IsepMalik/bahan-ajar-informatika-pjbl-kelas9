@@ -75,5 +75,16 @@
     "color": "blue",
     "features": ["Simulasi", "Audio", "Komik", "Kuis"],
     "htmlUrl": "INF9_PJBL_Penyajian_Data.html"
+  },
+  {
+    "id": "mod8",
+    "title": "Perancangan Konten",
+    "chapter": "Bab 3 - Perancangan Konten",
+    "project": " Paket Kampanye Digital SMPN 3 Bandung Bebas Plastik / Antiperundungan (1 Poster Digital Orisinal hasil kolaborasi Manusia + KA lengkap dengan caption & hashtag, plus 1 Storyboard/Draf Video Edukasi 30–60 detik siap produksi di CapCut atau Synthesia).",
+    "desc": "Modul digital interaktif Informatika Kelas IX berbasis PjBL 6 Sintaks yang membahas cara merancang konten digital kreatif melalui kolaborasi Manusia + Kecerdasan Artifisial (KA), mulai dari riset audiens, prompting terstruktur, penyuntingan orisinal, hingga verifikasi bebas typo dan hoaks.",
+    "status": "Aktif",
+    "color": "orange",
+    "features": ["Simulasi", "Audio", "Komik", "Kuis"],
+    "htmlUrl": "INF9_PJBL_Perancangan_Konten.html"
   }
 ]
