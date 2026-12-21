@@ -31,5 +31,16 @@
     "color": "orange",
     "features": ["Simulasi", "Audio", "Komik", "Kuis"],
     "htmlUrl": "INF9_PJBL_Analisis_Data_dan_Visualisasinya.html"
+  },
+  {
+    "id": "mod4",
+    "title": "Mengembangkan Library",
+    "chapter": "Bab 2 - Mengembangkan Library",
+    "project": "Library Visual Blok Kalkulator Geometri & Pensi (min. 4 function & 2 procedure tervalidasi) + Poster/Infografis Dokumentasi Tabel Modul & Grafik Efisiensi.",
+    "desc": "Modul digital interaktif berbasis Project-Based Learning (PjBL) 6 sintaks untuk Kelas 9 yang membimbing siswa merancang, membangun, menguji, dan mendokumentasikan Library dalam Pemrograman Visual Blok (Blockly/Scratch) guna mengatasi kode berulang dan rawan error.",
+    "status": "Aktif",
+    "color": "merah muda",
+    "features": ["Simulasi", "Audio", "Komik", "Kuis"],
+    "htmlUrl": "INF9_PJBL_Mengembangkan_Library.html"
   }
 ]
