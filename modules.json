@@ -86,5 +86,16 @@
     "color": "orange",
     "features": ["Simulasi", "Audio", "Komik", "Kuis"],
     "htmlUrl": "INF9_PJBL_Perancangan_Konten.html"
+  },
+  {
+    "id": "mod9",
+    "title": "Jenis Informasi",
+    "chapter": "Bab 4 - Jenis Informasi",
+    "project": "Infografis Kampanye & Lembar Audit Privasi Digital Dua Amplop Aman (format poster digital/cetak A3 atau panduan saku PDF/Canva) disertai checklist pra-unggah konten dan aktivasi Verifikasi Dua Langkah (2FA).",
+    "desc": "Modul digital interaktif Informatika Kelas IX ini membimbing siswa memahami perbedaan Informasi Publik dan Privat, klasifikasi Data Pribadi Umum vs Spesifik sesuai UU No. 27 Tahun 2022, serta ancaman siber (penyadapan Wi-Fi publik, phishing, dan ransomware) melalui 6 sintaks Project-Based Learning (PjBL).",
+    "status": "Aktif",
+    "color": "pink",
+    "features": ["Simulasi", "Audio", "Komik", "Kuis"],
+    "htmlUrl": "INF9_PJBL_Jenis_Informasi.html"
   }
 ]
