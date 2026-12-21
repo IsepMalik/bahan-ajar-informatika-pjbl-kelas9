@@ -53,5 +53,16 @@
     "color": "purple",
     "features": ["Simulasi", "Audio", "Komik", "Kuis"],
     "htmlUrl": "INF9_PJBL_Pemrograman_Visual_Blok.html"
+  },
+  {
+    "id": "mod6",
+    "title": "Pemrosesan Data",
+    "chapter": "Bab 2 - Pemrosesan Data",
+    "project": "Infografis Audit RAM & Blueprint Perangkat Pintar Ramah Siswa SMPN 3 Bandung (poster digital/A3 yang memetakan siklus Input → RAM → CPU [CU+ALU] → Output & Storage).",
+    "desc": "Modul digital interaktif Informatika Kelas IX berbasis PjBL 6 Sintaks yang membedah misteri komputer macet saat mengetik 5 + 3 hingga memahami siklus Input → Proses (RAM, CU, ALU) → Output & Penyimpanan.",
+    "status": "Aktif",
+    "color": "emerald",
+    "features": ["Simulasi", "Audio", "Komik", "Kuis"],
+    "htmlUrl": "INF9_PJBL_Pemrosesan_Data.html"
   }
 ]
